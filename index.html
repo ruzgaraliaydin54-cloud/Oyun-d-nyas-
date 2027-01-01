@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#78b9e8">
+  <title>Blok Dünyası</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+  <div id="oyun">
+
+    <!-- Yüklenme ekranı -->
+    <div id="yukleniyor">
+      <h1>🌍 BLOK DÜNYASI</h1>
+      <p>Dünya hazırlanıyor...</p>
+    </div>
+
+    <!-- Ana menü -->
+    <div id="ana-menu">
+      <h1>🌍 BLOK DÜNYASI</h1>
+      <p>Kendi dünyanı keşfet!</p>
+
+      <button id="oyuna-basla">OYUNA BAŞLA</button>
+      <button id="ayarlar">AYARLAR</button>
+    </div>
+
+    <!-- Oyun modu -->
+    <div id="mod-menusu">
+      <h2>OYUN MODUNU SEÇ</h2>
+
+      <button id="survival">
+        ⚔️ SURVIVAL
+      </button>
+
+      <button id="creative">
+        🧱 CREATIVE
+      </button>
+
+      <button id="adventure">
+        🗺️ ADVENTURE
+      </button>
+    </div>
+
+    <!-- Boyut seçimi -->
+    <div id="boyut-menusu">
+      <h2>DÜNYANI SEÇ</h2>
+
+      <button id="normal-dunya">
+        🌳 NORMAL DÜNYA
+      </button>
+
+      <button id="nether">
+        🔥 NETHER
+      </button>
+
+      <button id="end">
+        🌌 END
+      </button>
+    </div>
+
+    <!-- Oyun ekranı -->
+    <div id="oyun-arayuzu">
+
+      <div id="bilgi">
+        ❤️ Can: 10
+        <span>🍗 Açlık: 10</span>
+      </div>
+
+      <div id="hedef-noktasi">+</div>
+
+      <div id="envanter-alani"></div>
+
+      <div id="kontroller"></div>
+
+      <button id="duraklat">Ⅱ</button>
+
+    </div>
+
+  </div>
+
+  <!-- Oyun sistemi -->
+  <script type="module" src="oyun.js"></script>
+
+</body>
+</html>
